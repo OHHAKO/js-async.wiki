@@ -43,7 +43,8 @@ promise
 ```
 
 
-
+# Async/await
+Promise위에 조금 더 간편한 API를 제공하는 syntactic sugar.
 
 
 
