@@ -46,5 +46,8 @@ promise
 # Async/await
 Promise위에 조금 더 간편한 API를 제공하는 syntactic sugar.
 
+장점
+- Promise를 깔끔하게 짤 수 있다. (각자 장점이 다른 것 같다)
+- 동기식 흐름처럼 보이게 할 수 있다.
 
 
